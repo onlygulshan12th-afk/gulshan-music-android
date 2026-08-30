@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">GULSHAN MUSIC</string>
+    <string name="notification_channel">Music playback</string>
+</resources>
